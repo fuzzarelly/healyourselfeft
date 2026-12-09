@@ -78,6 +78,17 @@
       font-size: 1.15rem;
     }
   </style>
+<script type="speculationrules">
+{
+  "prefetch": [{
+    "where": { "and": [
+      { "href_matches": "/*" },
+      { "not": { "href_matches": "/class-access/*" } }
+    ]},
+    "eagerness": "moderate"
+  }]
+}
+</script>
 </head>
 <body>
 
